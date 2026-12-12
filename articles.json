@@ -1,4 +1,19 @@
 {
-  "last_updated": "2026-12-11T13:01:37.471022Z",
-  "articles": []
+  "last_updated": "2026-12-12T13:11:08.126251Z",
+  "articles": [
+    {
+      "id": "c2acd08bbab60d78",
+      "title": "AI debates debunked",
+      "source": "Ben's Bites",
+      "url": "https://www.bensbites.com/p/ai-debates-debunked",
+      "summary": "Be prepared for the questions around the holidays",
+      "published_at": "2026-12-11T14:02:23.406Z",
+      "category": "AI News",
+      "saved": false,
+      "metadata": {
+        "author": "Ben Tossell",
+        "newsletter_issue": ""
+      }
+    }
+  ]
 }

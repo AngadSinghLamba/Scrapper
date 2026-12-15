@@ -1,4 +1,19 @@
 {
-  "last_updated": "2026-12-14T11:50:19.165532Z",
-  "articles": []
+  "last_updated": "2026-12-15T17:50:35.435272Z",
+  "articles": [
+    {
+      "id": "495e98e7d5774942",
+      "title": "Computers and feet",
+      "source": "Ben's Bites",
+      "url": "https://www.bensbites.com/p/computers-and-feet",
+      "summary": "What else could a computer be",
+      "published_at": "2026-12-15T14:19:43.633Z",
+      "category": "AI News",
+      "saved": false,
+      "metadata": {
+        "author": "Ben Tossell",
+        "newsletter_issue": ""
+      }
+    }
+  ]
 }
